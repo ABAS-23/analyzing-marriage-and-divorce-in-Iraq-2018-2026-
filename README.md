@@ -20,16 +20,16 @@ Marriage and divorce statistics are published every month, but rarely analyzed t
 ## Dashboard Preview
 
 ### 1. Executive Summary
-![Executive Summary](images/01_executive_summary.png)
+![Executive Summary](iraq-marriage-divorce-analysis/images/01_executive_summary.png)
 
 ### 2. Marriage & Divorce
-![Marriage & Divorce](images/02_marriage_divorce.png)
+![Marriage & Divorce](iraq-marriage-divorce-analysis/images/02_marriage_divorce.png)
 
 ### 3. Economy & Poverty
-![Economy & Poverty](images/03_economy_poverty.png)
+![Economy & Poverty](iraq-marriage-divorce-analysis/images/03_economy_poverty.png)
 
 ### 4. Geography
-![Geography](images/04_geography.png)
+![Geography](iraq-marriage-divorce-analysis/images/04_geography.png)
 
 ---
 
@@ -103,7 +103,7 @@ RETURN DIVIDE ( [Total Marriage] - Prev, Prev )
 └── data/                # Cleaned datasets - add yours
 ```
 
-To reuse the look: in Power BI Desktop go to **View > Themes > Browse for themes** and select `theme/Iraq_Marriage_Divorce_Theme.json`. For the map, use a **Shape map** and add `maps/iraq_governorates.json` as a custom map.
+To reuse the look: in Power BI Desktop go to **View > Themes > Browse for themes** and select `iraq-marriage-divorce-analysis/theme/Iraq_Marriage_Divorce_Theme.json`. For the map, use a **Shape map** and add `iraq-marriage-divorce-analysis/maps/iraq_governorates.json` as a custom map.
 
 ---
 
